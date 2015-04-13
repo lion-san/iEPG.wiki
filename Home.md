@@ -1,0 +1,5 @@
+# MongoDB Project New for Rails
+http://qiita.com/ykyk1218/items/a305ed5c62e4a20c0cae
+
+# How Install MongoDB
+http://qiita.com/yoh-nak/items/f0c429f10347ae7ec98b
