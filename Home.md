@@ -9,3 +9,6 @@ https://github.com/mongoid/mongoid/issues/3489
 
 # For Heroku
 heroku config:set MONGOLAB_URI=xxxxxx
+
+# Start MongoDB
+mongod --dbpath D:\MongoDB\mongodb\data --logpath D:\MongoDB\mongodb\logs\mongodb.log --journal
